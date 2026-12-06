@@ -97,12 +97,12 @@
     <p class="eyebrow">Our commitment to your privacy</p>
     <h1>Privacy Policy</h1>
     <p class="intro">Portrait Flow is a portrait-editing app for iOS and Android. Your images are edited directly on your device. This policy explains what stays on your device and what information may be processed by advertising, purchase, and platform services.</p>
-    <p class="updated"><strong>Effective date:</strong> November 2, 2026 &nbsp;·&nbsp; <strong>Last updated:</strong> November 2, 2026</p>
+    <p class="updated"><strong>Effective date:</strong> November 2, 2026 &nbsp;·&nbsp; <strong>Last updated:</strong> December 6, 2026</p>
   </div>
 
   <main id="main" class="wrap">
     <div class="summary" aria-label="Privacy summary">
-      <article><span class="symbol" aria-hidden="true">▧</span><h2>Photos stay on your device</h2><p>Editing happens locally. We do not upload your portraits to a server for processing.</p></article>
+      <article><span class="symbol" aria-hidden="true">▧</span><h2>Photo editing stays on your device</h2><p>Editing happens locally. We do not upload your portraits to a server for processing.</p></article>
       <article><span class="symbol" aria-hidden="true">◇</span><h2>You choose what to share</h2><p>Exports go only to the save or share destination you select.</p></article>
       <article><span class="symbol" aria-hidden="true">◎</span><h2>Third-party services are disclosed</h2><p>AdMob may support rewarded ads; RevenueCat helps manage Pro purchases.</p></article>
     </div>
@@ -112,7 +112,7 @@
         <p class="nav-label">On this page</p>
         <ol>
           <li><a href="#about">1. About this policy</a></li>
-          <li><a href="#photos">2. Your photos and edits</a></li>
+          <li><a href="#photos">2. Photos and face data</a></li>
           <li><a href="#data">3. Information processed</a></li>
           <li><a href="#services">4. Third-party services</a></li>
           <li><a href="#permissions">5. Permissions</a></li>
@@ -133,15 +133,16 @@
         </section>
 
         <section id="photos">
-          <h2>2. Your photos and edits</h2>
-          <ul>
-            <li><strong>Local editing:</strong> Images you select are decoded and processed on your device using the App's image editor. We do not operate a server that receives your photos for editing.</li>
-            <li><strong>No face identification:</strong> The App provides image distortion and painting tools. It does not use your photos to identify people or build biometric profiles.</li>
-            <li><strong>Temporary editing session:</strong> The original image and the in-progress edit are held for the editing session; the App does not currently offer cloud sync or saved editable projects.</li>
-            <li><strong>Exports:</strong> If you have Pro and choose to export, the App creates a new PNG or JPEG file. Newly encoded exports do not preserve the original image's embedded EXIF or GPS metadata.</li>
-            <li><strong>Your decision to share:</strong> Saving a photo to your gallery or Files keeps it at the destination you choose. Using the device's Share feature may transmit the exported image to a third-party app or service you select; that service's privacy practices then apply.</li>
-          </ul>
-          <div class="note"><strong>In short:</strong> Your portrait content is not sent to Google AdMob or RevenueCat by Portrait Flow for photo editing.</div>
+          <h2>2. Your photos, face data, and edits</h2>
+          <h3 id="face-data">2.1 Face data: access, use, and sharing</h3>
+          <p>Portrait Flow does not collect or upload face data off your device. When you select a photo that contains a face, the app reads that photo's pixels locally only to display the image, apply the brushes you choose, and create an export you request.</p>
+          <p>The app does not detect or identify faces, extract facial landmarks, create face templates or embeddings, or use Face ID, TrueDepth, or ARKit face tracking. It does not infer identity, age, gender, emotions, health, or other attributes from faces.</p>
+          <p>We do not use photos or face content for advertising, analytics, profiling, or AI/model training. We do not sell, license, or share this content with Google AdMob, RevenueCat, or any other third party. These SDKs receive no image pixels, face measurements, brush masks, or edit history from the app.</p>
+          <p>Brush masks, displacement maps, and undo/redo history describe the manual edits you make to pixels; they are not facial measurements or biometric profiles. They remain on your device. See <a href="#face-retention">Section 6.1</a> for local storage, retention, and deletion.</p>
+          <h3 id="photo-exports">2.2 Exports and sharing you choose</h3>
+          <p>If you have Pro and choose to export, the app creates a new PNG or JPEG file locally. Newly encoded exports do not preserve the original image's embedded EXIF or GPS metadata.</p>
+          <p>We do not automatically upload photos or provide cloud photo storage or cloud editing. The only photo sharing is an export or share action you initiate to a destination you select. A destination app or an enabled operating-system service, such as iCloud Photos, iCloud Drive, or device backup, may store or sync your images under its own settings and privacy policy. Such copies are controlled by you and that service, not by Portrait Flow.</p>
+          <div class="note"><strong>Photo content and service data are different:</strong> Google AdMob and RevenueCat may process the separate advertising, technical, and purchase information described in Sections 3 and 4. They are not given your selected photos or face content.</div>
         </section>
 
         <section id="data">
@@ -174,12 +175,14 @@
 
         <section id="retention">
           <h2>6. Storage, security, and retention</h2>
-          <ul>
-            <li><strong>Portraits and edits:</strong> held locally for the active editing session. Closing or resetting the App discards the active project; the App does not store copies on our own servers.</li>
-            <li><strong>Exported files:</strong> remain in your selected gallery, file location, or sharing destination until you or that destination removes them. Temporary export files may be created on-device and are subject to the App's cleanup process and the operating system's temporary-file management.</li>
-            <li><strong>Purchase and ad data:</strong> are retained by relevant service providers according to their policies and applicable legal obligations. Removing the App does not automatically erase their transaction records.</li>
-            <li><strong>Security:</strong> local image processing reduces exposure of photo content to remote services, but no software or storage system can guarantee absolute security.</li>
-          </ul>
+          <h3 id="face-retention">6.1 Photos and face content: local retention and deletion</h3>
+          <p>The working image, brush mask, displacement map, and undo/redo history are kept in device memory for the current editing session. They are replaced when another image is loaded and are lost when the app process ends; backgrounding the app does not necessarily end that session. The app does not save an editable project or keep a server-side copy.</p>
+          <p>Image selection can create a local temporary/cache copy. On iOS, temporary export files in the app's export cache are deleted when the app next starts. Picker/cache copies otherwise remain subject to operating-system cleanup; we do not promise they are erased immediately when an edit ends. To remove the app's remaining local files on iOS, delete the app rather than offloading it.</p>
+          <p>Your original photo remains in its original Photos or Files location. An exported file remains at the save/share destination you choose until you or that destination removes it. Delete those images separately, including any Recently Deleted folder, backups, or cloud copies that you control.</p>
+          <p>There is no face-data retention period on our servers because we do not receive or store face data.</p>
+          <h3>6.2 Other service data and security</h3>
+          <p>Purchase and advertising data are retained by the relevant service providers according to their policies and applicable legal obligations. Removing the app does not automatically erase their transaction records. This is separate from photos and face content, which are not sent to those providers by the app.</p>
+          <p>Local image processing reduces exposure of photo content to remote services, but no software or storage system can guarantee absolute security.</p>
         </section>
 
         <section id="choices">
@@ -188,7 +191,7 @@
             <li><strong>Advertising choices:</strong> where ads are enabled, open <em>Settings → Advertising privacy options</em> in the App to review available consent choices. You can choose not to watch a rewarded ad; this may limit free use of your own photos.</li>
             <li><strong>No-ad option:</strong> Portrait Flow Pro provides an ad-free experience and adds export features.</li>
             <li><strong>Photo access:</strong> manage permissions in iOS or Android Settings.</li>
-            <li><strong>Remove local images:</strong> replace the current photo or close the App to discard the unsaved editing session; delete exported images from the locations where you saved them.</li>
+            <li><strong>Remove local images:</strong> import another photo or fully terminate the App process to discard the working edit. Temporary/cache copies follow the retention practices in <a href="#face-retention">Section 6.1</a>; deleting the App removes its remaining local app files. Delete original photos and exports separately from their saved locations.</li>
             <li><strong>Purchase information:</strong> use <em>Restore purchases</em> in the App to restore eligible purchases. To request access to, correction of, or deletion of personal information held in connection with the App, contact us using the details below. Some purchase records may need to be retained by stores or providers for legal or transaction purposes.</li>
           </ul>
           <p>Depending on your location, you may have additional data-protection rights, including rights to access, correct, delete, or object to certain processing. We will handle requests as required by applicable law and may direct you to the relevant service provider when it independently controls the data.</p>
@@ -221,7 +224,7 @@
   </main>
 
   <footer>
-    <div class="footer-inner"><span>© 2026 Portrait Flow. Your creativity stays yours.</span><span>Privacy Policy · Updated November 2, 2026</span></div>
+    <div class="footer-inner"><span>© 2026 Portrait Flow. Your creativity stays yours.</span><span>Privacy Policy · Updated December 6, 2026</span></div>
   </footer>
 </body>
 </html>
